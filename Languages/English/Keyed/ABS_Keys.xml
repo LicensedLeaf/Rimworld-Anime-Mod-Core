@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ABS_Roster>Hero roster</ABS_Roster>
+  <ABS_Summon>Summon</ABS_Summon>
+  <ABS_SummonButton>Summon ({0} shards)</ABS_SummonButton>
+  <ABS_ShardCount>{0} shards (a summon costs {1})</ABS_ShardCount>
+  <ABS_FirstSummon>Your first summon always calls the pack's main hero.</ABS_FirstSummon>
+  <ABS_Featured>Featured: {0}. Guaranteed within {1} summons.</ABS_Featured>
+  <ABS_Pity>A new hero is guaranteed within {0} summons.</ABS_Pity>
+  <ABS_AllOwned>Every hero has answered. Summons can now strengthen them.</ABS_AllOwned>
+  <ABS_Recall>Recall</ABS_Recall>
+  <ABS_Deploy>Deploy</ABS_Deploy>
+  <ABS_Locate>Locate</ABS_Locate>
+  <ABS_StatusNotSummoned>Not summoned</ABS_StatusNotSummoned>
+  <ABS_StatusActive>In the field</ABS_StatusActive>
+  <ABS_StatusDowned>Down, needs help</ABS_StatusDowned>
+  <ABS_StatusReady>Ready to deploy</ABS_StatusReady>
+  <ABS_StatusResting>Resting, ready in {0}</ABS_StatusResting>
+  <ABS_StatusRecovering>Recovering, ready in {0}</ABS_StatusRecovering>
+  <ABS_NoMap>Open a colony map first.</ABS_NoMap>
+  <ABS_NeedPack>Install a hero pack first.</ABS_NeedPack>
+  <ABS_NeedBeacon>You need a powered summon beacon on this map.</ABS_NeedBeacon>
+  <ABS_NeedShards>You need {0} summon shards that are not forbidden.</ABS_NeedShards>
+  <ABS_NotOnMap>This hero is not on a map.</ABS_NotOnMap>
+  <ABS_Downed>Downed heroes cannot be recalled. Rescue them first.</ABS_Downed>
+  <ABS_MentalState>This hero is having a mental break.</ABS_MentalState>
+  <ABS_ReadyIn>Ready in {0}.</ABS_ReadyIn>
+  <ABS_SummonedLabel>{0} has arrived</ABS_SummonedLabel>
+  <ABS_SummonedText>{0} answered your call and joined the colony.\n\n{1}</ABS_SummonedText>
+  <ABS_AscendLabel>{0} went beyond</ABS_AscendLabel>
+  <ABS_AscendText>The shards resonated with {0}, raising their Quirk to level {1}.</ABS_AscendText>
+  <ABS_Supplies>No hero answered this time, but supplies came through: {0}. Guaranteed hero within {1} summons.</ABS_Supplies>
+  <ABS_HeroLost>{0} vanished, and can be summoned again.</ABS_HeroLost>
+  <ABS_RetreatLabel>{0} retreated</ABS_RetreatLabel>
+  <ABS_RetreatText>{0} was pulled out moments before a fatal blow. They will be ready to deploy again in {1}, with their gear and training intact.</ABS_RetreatText>
+  <ABS_OpenRoster>Hero roster</ABS_OpenRoster>
+  <ABS_OpenRosterDesc>Summon, recall and deploy heroes.</ABS_OpenRosterDesc>
+  <ABS_CondenserProgress>Condensing shard: {0}</ABS_CondenserProgress>
+  <ABS_VillainArcs>Villain arcs</ABS_VillainArcs>
+  <ABS_ArcTitle>Tier {0}: {1}</ABS_ArcTitle>
+  <ABS_ArcCompleted>Defeated for good.</ABS_ArcCompleted>
+  <ABS_ArcActive>They are attacking now!</ABS_ArcActive>
+  <ABS_ArcScheduled>Attack expected in {0}.</ABS_ArcScheduled>
+  <ABS_ArcLocked>Unlocks when you have summoned {0}.</ABS_ArcLocked>
+  <ABS_ReqHeroes>{0}</ABS_ReqHeroes>
+  <ABS_ReqCount>{0} heroes in total</ABS_ReqCount>
+  <ABS_ReqDays>Not before day {0}.</ABS_ReqDays>
+  <ABS_And> and </ABS_And>
+  <ABS_Or> or </ABS_Or>
+  <ABS_ArcWarningLabel>Villains stirring: {0}</ABS_ArcWarningLabel>
+  <ABS_ArcVictoryLabel>Victory: {0}</ABS_ArcVictoryLabel>
+  <ABS_QuirkTitle>{0} Lv {1}</ABS_QuirkTitle>
+  <ABS_QuirkTooltip>{0}, level {1}. Powers use {2}, which returns at {3} per second, twice as fast while resting.\n\nPower strength: {4}. The Quirk grows as it is used, and fastest in real fights.</ABS_QuirkTooltip>
+  <ABS_QuirkXp>Growth: {0} / {1}</ABS_QuirkXp>
+  <ABS_QuirkNext>Level {0} unlocks: {1}</ABS_QuirkNext>
+  <ABS_QuirkCost>Uses {0} {1}</ABS_QuirkCost>
+  <ABS_QuirkLevel>{0}'s {1} grew to level {2}.</ABS_QuirkLevel>
+  <ABS_QuirkLevelPower>{0}'s {1} grew to level {2} and unlocked {3}!</ABS_QuirkLevelPower>
+  <ABS_QuirkErased>Quirk erased</ABS_QuirkErased>
+  <ABS_NoQuirk>Needs the matching Quirk.</ABS_NoQuirk>
+  <ABS_NeedStamina>Needs {0} {1}.</ABS_NeedStamina>
+  <ABS_SuitUp>Suit up</ABS_SuitUp>
+  <ABS_SuitUpDesc>Change into costume and fight as {0}.\n\nThe costume is armored and mends itself each time it is put on. In costume, Quirk powers are {1} stronger and stamina returns {2} faster, but everyday work is slower.</ABS_SuitUpDesc>
+  <ABS_StandDown>Stand down</ABS_StandDown>
+  <ABS_StandDownDesc>Change back into everyday clothes and go by {0} again.</ABS_StandDownDesc>
+  <ABS_DownedCostume>Cannot change clothes while downed.</ABS_DownedCostume>
+  <ABS_VillainEscaped>{0} was beaten and slipped away. They will be back.</ABS_VillainEscaped>
+  <ABS_RaidBeatenText>{0} was beaten, and got away before anyone could finish it. Everyone they brought is running.\n\nThey left {1} summon shards behind.</ABS_RaidBeatenText>
+  <ABS_RaidBeatenRival>{0} will remember that it was {1} who did this.</ABS_RaidBeatenRival>
+  <ABS_RaidBeatenReturn>{0} will come back stronger. Nobody dies for good in a raid, so keep beating them until their trail can be followed home.</ABS_RaidBeatenReturn>
+  <ABS_RaidBeatenTrail>This time {0} left a trail. Your people are following it to the hideout, and there they can be finished.</ABS_RaidBeatenTrail>
+  <ABS_ReturnText>{0} is back. It is their return number {1}, and they are stronger than before.</ABS_ReturnText>
+  <ABS_ReturnRivalText>{0} is back, and looking for {2}. It is their return number {1}, and they are stronger than before.</ABS_ReturnRivalText>
+  <ABS_HideoutLabel>{0}'s hideout</ABS_HideoutLabel>
+  <ABS_ShowdownName>Showdown with {0}</ABS_ShowdownName>
+  <ABS_ShowdownText>The trail ends here. {0} has got away from you this many times: {3}. Now you know where they go afterwards, and there is no way out of it.\n\nTake a caravan to the hideout and finish the fight. Heroes can also be deployed straight onto the map once somebody has arrived. This is the only place where {0} can be killed.\n\nReward: {1} summon shards. The hideout will be abandoned in {2}, and after that {0} goes back to raiding.</ABS_ShowdownText>
+  <ABS_ShowdownMissedLabel>{0} moved on</ABS_ShowdownMissedLabel>
+  <ABS_ShowdownMissedText>{0} abandoned the hideout before it was finished. Expect another raid in about {1}. Beat it, and the trail can be picked up again.</ABS_ShowdownMissedText>
+  <ABS_ArcShowdown>{0}'s hideout has been found! Finish it within {1}.</ABS_ArcShowdown>
+  <ABS_ArcReturning>{0} got away. Escapes so far: {1}. Back in about {2}.</ABS_ArcReturning>
+  <ABS_ArcTracking>{0} got away. Escapes so far: {1}. Hideout found in about {2}.</ABS_ArcTracking>
+</LanguageData>

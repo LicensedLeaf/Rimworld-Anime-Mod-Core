@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>ABS_SummonShard</defName>
+    <label>summon shard</label>
+    <description>A sliver of crystallised willpower. Offer enough of them to a summon beacon and someone will answer.</description>
+    <graphicData>
+      <texPath>Things/Item/ABS_SummonShard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <soundInteract>Standard_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MarketValue>45</MarketValue>
+      <Mass>0.05</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>Items</li>
+    </thingCategories>
+    <tradeTags>
+      <li>ExoticMisc</li>
+    </tradeTags>
+    <tickerType>Never</tickerType>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>ABS_SummonBeacon</defName>
+    <label>summon beacon</label>
+    <description>Calls heroes from other worlds in exchange for summon shards. While powered it slowly condenses new shards. Only one beacon per map can work at a time.\n\nThe first beacon you build comes with enough shards for one summon.</description>
+    <graphicData>
+      <texPath>Things/Building/ABS_SummonBeacon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.6, 2.6)</drawSize>
+      <shadowData>
+        <volume>(1.6, 0.6, 1.4)</volume>
+      </shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <size>(2, 2)</size>
+    <rotatable>false</rotatable>
+    <tickerType>Rare</tickerType>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <Flammability>0.4</Flammability>
+      <Beauty>12</Beauty>
+      <Mass>40</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <costList>
+      <Steel>120</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <Silver>100</Silver>
+    </costList>
+    <designationCategory>Misc</designationCategory>
+    <uiOrder>2110</uiOrder>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>150</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(110, 200, 255, 0)</glowColor>
+      </li>
+      <li Class="AnimeBossSummon.CompProperties_ShardCondenser">
+        <ticksPerShard>30000</ticksPerShard>
+        <starterShards>10</starterShards>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>ABS_QuirkLeap</defName>
+    <label>leaping hero</label>
+    <thingClass>AnimeBossSummon.PawnFlyer_QuirkLeap</thingClass>
+    <pawnFlyer>
+      <flightDurationMin>0.25</flightDurationMin>
+      <flightSpeed>24</flightSpeed>
+    </pawnFlyer>
+  </ThingDef>
+
+  <VEF.Abilities.AbilityDef Name="ABS_QuirkPower" Abstract="True">
+    <abilityClass>AnimeBossSummon.Ability_Quirk</abilityClass>
+    <castSound>Longjump_Jump</castSound>
+    <targetCount>1</targetCount>
+  </VEF.Abilities.AbilityDef>
+
+  <!-- Given to a named villain who got away. Severity is the number of escapes. -->
+  <HediffDef>
+    <defName>ABS_Grudge</defName>
+    <label>grudge</label>
+    <description>Beaten before, and back with a score to settle. Every escape has made them tougher, faster and harder hitting.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.9, 0.35, 0.35)</defaultLabelColor>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>5</maxSeverity>
+    <stages>
+      <li>
+        <minSeverity>1</minSeverity>
+        <label>returned once</label>
+        <painFactor>0.88</painFactor>
+        <statFactors>
+          <IncomingDamageFactor>0.92</IncomingDamageFactor>
+          <MeleeDamageFactor>1.10</MeleeDamageFactor>
+          <MoveSpeed>1.03</MoveSpeed>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>2</minSeverity>
+        <label>returned twice</label>
+        <painFactor>0.76</painFactor>
+        <statFactors>
+          <IncomingDamageFactor>0.84</IncomingDamageFactor>
+          <MeleeDamageFactor>1.20</MeleeDamageFactor>
+          <MoveSpeed>1.06</MoveSpeed>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>3</minSeverity>
+        <label>returned three times</label>
+        <painFactor>0.64</painFactor>
+        <statFactors>
+          <IncomingDamageFactor>0.76</IncomingDamageFactor>
+          <MeleeDamageFactor>1.30</MeleeDamageFactor>
+          <MoveSpeed>1.09</MoveSpeed>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>4</minSeverity>
+        <label>returned four times</label>
+        <painFactor>0.52</painFactor>
+        <statFactors>
+          <IncomingDamageFactor>0.68</IncomingDamageFactor>
+          <MeleeDamageFactor>1.40</MeleeDamageFactor>
+          <MoveSpeed>1.12</MoveSpeed>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>5</minSeverity>
+        <label>returned again and again</label>
+        <painFactor>0.40</painFactor>
+        <statFactors>
+          <IncomingDamageFactor>0.60</IncomingDamageFactor>
+          <MeleeDamageFactor>1.50</MeleeDamageFactor>
+          <MoveSpeed>1.15</MoveSpeed>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- The showdown: the only place where a named villain can die -->
+  <SitePartDef>
+    <defName>ABS_VillainHideout</defName>
+    <label>villain hideout</label>
+    <description>The place a villain goes back to after every defeat. This time there is nowhere left to run.</description>
+    <workerClass>SitePartWorker</workerClass>
+    <siteTexture>World/WorldObjects/Sites/Outpost</siteTexture>
+    <expandingIconTexture>World/WorldObjects/Expanding/Sites/Outpost</expandingIconTexture>
+    <applyFactionColorToSiteTexture>true</applyFactionColorToSiteTexture>
+    <showFactionInInspectString>true</showFactionInInspectString>
+    <requiresFaction>true</requiresFaction>
+    <approachOrderString>Attack {0}</approachOrderString>
+    <approachingReportString>Attacking {0}.</approachingReportString>
+    <arrivedLetter>This is the hideout. The villain is somewhere inside, and has nowhere left to run.</arrivedLetter>
+    <arrivedLetterDef>ThreatBig</arrivedLetterDef>
+    <wantsThreatPoints>true</wantsThreatPoints>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+    <gravShipsCanLandOn>true</gravShipsCanLandOn>
+    <tags>
+      <li>ABS_VillainHideout</li>
+    </tags>
+  </SitePartDef>
+
+  <GenStepDef>
+    <defName>ABS_HideoutBuildings</defName>
+    <linkWithSite>ABS_VillainHideout</linkWithSite>
+    <order>400</order>
+    <genStep Class="GenStep_Outpost">
+      <size>24</size>
+      <settlementDontGeneratePawns>true</settlementDontGeneratePawns>
+    </genStep>
+  </GenStepDef>
+
+  <GenStepDef>
+    <defName>ABS_HideoutPower</defName>
+    <linkWithSite>ABS_VillainHideout</linkWithSite>
+    <order>401</order>
+    <genStep Class="GenStep_Power"/>
+  </GenStepDef>
+
+  <GenStepDef>
+    <defName>ABS_HideoutVillains</defName>
+    <linkWithSite>ABS_VillainHideout</linkWithSite>
+    <order>450</order>
+    <genStep Class="AnimeBossSummon.GenStep_Showdown"/>
+  </GenStepDef>
+
+  <!-- Only made by the villain arcs, never by a storyteller -->
+  <QuestScriptDef>
+    <defName>ABS_Showdown</defName>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <randomlySelectable>false</randomlySelectable>
+    <endOnColonyMove>false</endOnColonyMove>
+    <root Class="QuestNode_Sequence"/>
+  </QuestScriptDef>
+
+  <MainButtonDef>
+    <defName>ABS_Heroes</defName>
+    <label>heroes</label>
+    <description>Summon heroes, recall or deploy them, and track villain arcs.</description>
+    <tabWindowClass>AnimeBossSummon.MainTabWindow_Heroes</tabWindowClass>
+    <order>67</order>
+  </MainButtonDef>
+
+</Defs>
