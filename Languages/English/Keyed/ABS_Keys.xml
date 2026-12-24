@@ -150,4 +150,11 @@
   <ABS_PrizeBackLabel>{0} found</ABS_PrizeBackLabel>
   <ABS_PrizeBackText>The {0} was lost, but it seems to know where it belongs. It has turned up near your colony.</ABS_PrizeBackText>
   <ABS_SettingSuspense>Summon suspense: {0} seconds for three stars, {1} for five (a click always skips it)</ABS_SettingSuspense>
+  <ABS_OwnLook_Title>own drawings</ABS_OwnLook_Title>
+  <ABS_OwnLook_Size>size</ABS_OwnLook_Size>
+  <ABS_OwnLook_Up>up</ABS_OwnLook_Up>
+  <ABS_OwnLook_Right>right</ABS_OwnLook_Right>
+  <ABS_OwnLook_Copy>Copy the numbers</ABS_OwnLook_Copy>
+  <ABS_OwnLook_Copied>Copied. Paste them over the same lines in the file of {0}.</ABS_OwnLook_Copied>
+  <ABS_OwnLook_None>{0} wears no drawings of your own right now.</ABS_OwnLook_None>
 </LanguageData>
