@@ -4,7 +4,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>ABS_SummonShard</defName>
     <label>summon shard</label>
-    <description>A sliver of crystallised willpower. Offer enough of them to a summon beacon and someone will answer.</description>
+    <description>A sliver of crystallised willpower. Offer ten of them to a summon beacon and someone will answer.\n\nNo trader deals in them. Villains hoard them, so they have to be taken: from a guarded cache, from a gang that comes for yours, or from a villain who has been beaten for good.</description>
     <graphicData>
       <texPath>Things/Item/ABS_SummonShard</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -14,7 +14,7 @@
     <soundDrop>Standard_Drop</soundDrop>
     <stackLimit>75</stackLimit>
     <statBases>
-      <MarketValue>45</MarketValue>
+      <MarketValue>120</MarketValue>
       <Mass>0.05</Mass>
       <MaxHitPoints>100</MaxHitPoints>
       <Flammability>0</Flammability>
@@ -22,9 +22,7 @@
     <thingCategories>
       <li>Items</li>
     </thingCategories>
-    <tradeTags>
-      <li>ExoticMisc</li>
-    </tradeTags>
+    <tradeability>None</tradeability>
     <tickerType>Never</tickerType>
     <healthAffectsPrice>false</healthAffectsPrice>
     <resourceReadoutPriority>Middle</resourceReadoutPriority>
@@ -33,7 +31,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>ABS_SummonBeacon</defName>
     <label>summon beacon</label>
-    <description>Calls heroes from other worlds in exchange for summon shards. While powered it slowly condenses new shards. Only one beacon per map can work at a time.\n\nThe first beacon you build comes with enough shards for one summon.</description>
+    <description>Calls heroes from other worlds in exchange for summon shards. It draws on the shards alone and needs no power. It can be packed up and moved.</description>
     <graphicData>
       <texPath>Things/Building/ABS_SummonBeacon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -63,26 +61,22 @@
       <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
     </building>
     <costList>
-      <Steel>120</Steel>
-      <ComponentIndustrial>3</ComponentIndustrial>
-      <Silver>100</Silver>
+      <Steel>150</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <Gold>25</Gold>
     </costList>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
     <designationCategory>Misc</designationCategory>
     <uiOrder>2110</uiOrder>
     <comps>
-      <li Class="CompProperties_Power">
-        <compClass>CompPowerTrader</compClass>
-        <basePowerConsumption>150</basePowerConsumption>
-      </li>
-      <li Class="CompProperties_Flickable" />
       <li Class="CompProperties_Glower">
         <glowRadius>6</glowRadius>
         <glowColor>(110, 200, 255, 0)</glowColor>
       </li>
-      <li Class="AnimeBossSummon.CompProperties_ShardCondenser">
-        <ticksPerShard>30000</ticksPerShard>
-        <starterShards>10</starterShards>
-      </li>
+      <li Class="AnimeBossSummon.CompProperties_SummonBeacon" />
     </comps>
   </ThingDef>
 
@@ -98,9 +92,231 @@
 
   <VEF.Abilities.AbilityDef Name="ABS_QuirkPower" Abstract="True">
     <abilityClass>AnimeBossSummon.Ability_Quirk</abilityClass>
+    <gizmoClass>AnimeBossSummon.Command_Quirk</gizmoClass>
     <castSound>Longjump_Jump</castSound>
     <targetCount>1</targetCount>
   </VEF.Abilities.AbilityDef>
+
+  <!-- Worn with the hero outfit: its built-in armor and support gear protect every part of the body -->
+  <HediffDef>
+    <defName>ABS_HeroForm</defName>
+    <label>hero form</label>
+    <description>Suited up and holding nothing back. The outfit's support gear protects the whole body, and every blow lands harder.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(1, 0.82, 0.35)</defaultLabelColor>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <stages>
+      <li>
+        <painFactor>0.6</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>0.60</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.50</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.75</IncomingDamageFactor>
+          <MeleeDamageFactor>1.35</MeleeDamageFactor>
+          <MoveSpeed>1.1</MoveSpeed>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- The boss of a showdown. Severity is the phase. -->
+  <HediffDef>
+    <defName>ABS_Dismantled</defName>
+    <label>shattered</label>
+    <description>Taken apart and dropped. The body holds together, but only just: the same blow again would be the last.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.9, 0.35, 0.3)</defaultLabelColor>
+    <isBad>true</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>50000~70000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.25</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <JobDef>
+    <defName>ABS_Transform</defName>
+    <driverClass>AnimeBossSummon.JobDriver_Transform</driverClass>
+    <reportString>transforming.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+    <alwaysShowWeapon>false</alwaysShowWeapon>
+    <suspendable>false</suspendable>
+  </JobDef>
+
+  <ThingDef>
+    <defName>ABS_TransformShow</defName>
+    <label>transformation</label>
+    <thingClass>AnimeBossSummon.TransformShow</thingClass>
+    <category>Ethereal</category>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <isSaveable>false</isSaveable>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <rotatable>false</rotatable>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+
+  <!-- For heroes who fly in costume. The second stage is the flight itself, which the game makes 2.8 times as fast as walking. -->
+  <HediffDef>
+    <defName>ABS_Airborne</defName>
+    <label>wings</label>
+    <description>Takes to the air when drafted. Mud, shallow water, traps and fences do not matter up there. Deep water and walls take a glide.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>0.1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <label>ready</label>
+        <statOffsets>
+          <MaxFlightTime>30000</MaxFlightTime>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.5</minSeverity>
+        <label>in the air</label>
+        <statOffsets>
+          <MaxFlightTime>30000</MaxFlightTime>
+        </statOffsets>
+        <statFactors>
+          <MoveSpeed>0.5</MoveSpeed>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <JobDef>
+    <defName>ABS_GoAndCast</defName>
+    <driverClass>AnimeBossSummon.JobDriver_GoAndCast</driverClass>
+    <reportString>using a power on TargetA.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+    <alwaysShowWeapon>false</alwaysShowWeapon>
+  </JobDef>
+
+  <HediffDef>
+    <defName>ABS_RewindComa</defName>
+    <label>spent</label>
+    <description>Gave everything to turn someone else back. Nothing helps but sleep.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.94, 0.8, 0.4)</defaultLabelColor>
+    <isBad>true</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>180000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.1</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>ABS_Unleashed</defName>
+    <label>unleashed</label>
+    <description>Cornered, with nothing left to protect. Each time they are beaten they stand up again, worse than before.</description>
+    <hediffClass>AnimeBossSummon.Hediff_Unleashed</hediffClass>
+    <defaultLabelColor>(1, 0.25, 0.25)</defaultLabelColor>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>4</maxSeverity>
+    <stages>
+      <li>
+        <minSeverity>1</minSeverity>
+        <label>cornered</label>
+        <painFactor>0</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>0.10</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.10</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.10</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.50</IncomingDamageFactor>
+          <MeleeDamageFactor>1.70</MeleeDamageFactor>
+          <MoveSpeed>1.05</MoveSpeed>
+          <StaggerDurationFactor>0</StaggerDurationFactor>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>2</minSeverity>
+        <label>second wind</label>
+        <painFactor>0</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.15</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.45</IncomingDamageFactor>
+          <MeleeDamageFactor>2.10</MeleeDamageFactor>
+          <MoveSpeed>1.12</MoveSpeed>
+          <StaggerDurationFactor>0</StaggerDurationFactor>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>3</minSeverity>
+        <label>beyond all limits</label>
+        <painFactor>0</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>0.20</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.20</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.40</IncomingDamageFactor>
+          <MeleeDamageFactor>2.50</MeleeDamageFactor>
+          <MoveSpeed>1.2</MoveSpeed>
+          <StaggerDurationFactor>0</StaggerDurationFactor>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>4</minSeverity>
+        <label>nothing left to lose</label>
+        <painFactor>0</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.25</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.35</IncomingDamageFactor>
+          <MeleeDamageFactor>3.00</MeleeDamageFactor>
+          <MoveSpeed>1.28</MoveSpeed>
+          <StaggerDurationFactor>0</StaggerDurationFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
 
   <!-- Given to a named villain who got away. Severity is the number of escapes. -->
   <HediffDef>
@@ -168,7 +384,7 @@
   </HediffDef>
 
   <!-- The showdown: the only place where a named villain can die -->
-  <SitePartDef>
+  <SitePartDef Name="ABS_HideoutBase">
     <defName>ABS_VillainHideout</defName>
     <label>villain hideout</label>
     <description>The place a villain goes back to after every defeat. This time there is nowhere left to run.</description>
@@ -214,6 +430,114 @@
     <genStep Class="AnimeBossSummon.GenStep_Showdown"/>
   </GenStepDef>
 
+  <!-- Shard quests -->
+  <SitePartDef ParentName="ABS_HideoutBase">
+    <defName>ABS_ShardCache</defName>
+    <label>shard cache</label>
+    <description>A villain stash with people guarding it.</description>
+    <arrivedLetter>The cache is somewhere in these buildings, and the people guarding it have not noticed you yet.\n\nDefeat everyone here, and destroy any turrets, to take the shards.</arrivedLetter>
+    <tags Inherit="False">
+      <li>ABS_ShardCache</li>
+    </tags>
+  </SitePartDef>
+
+  <GenStepDef>
+    <defName>ABS_CacheBuildings</defName>
+    <linkWithSite>ABS_ShardCache</linkWithSite>
+    <order>400</order>
+    <genStep Class="GenStep_Outpost">
+      <size>20</size>
+      <settlementDontGeneratePawns>true</settlementDontGeneratePawns>
+    </genStep>
+  </GenStepDef>
+
+  <GenStepDef>
+    <defName>ABS_CachePower</defName>
+    <linkWithSite>ABS_ShardCache</linkWithSite>
+    <order>401</order>
+    <genStep Class="GenStep_Power"/>
+  </GenStepDef>
+
+  <GenStepDef>
+    <defName>ABS_CacheVillains</defName>
+    <linkWithSite>ABS_ShardCache</linkWithSite>
+    <order>450</order>
+    <genStep Class="AnimeBossSummon.GenStep_Showdown"/>
+  </GenStepDef>
+
+  <QuestScriptDef>
+    <defName>ABS_CacheQuest</defName>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <randomlySelectable>false</randomlySelectable>
+    <expireDaysRange>5~8</expireDaysRange>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->The [hidden] [stash]</li>
+        <li>questName->[hidden] [stash]</li>
+        <li>hidden->Hidden</li>
+        <li>hidden->Stolen</li>
+        <li>hidden->Guarded</li>
+        <li>hidden->Glittering</li>
+        <li>stash->Cache</li>
+        <li>stash->Stash</li>
+        <li>stash->Hoard</li>
+        <li>stash->Shards</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->A frightened courier has told your people where [villains] keeps some of its summon shards: a guarded hideout within a few days' travel.\n\nSend a caravan, defeat everyone there and destroy any turrets, and [shardCount] shards will be brought to your colony. Heroes can also be deployed straight onto the map once somebody has arrived.\n\nThe shards will be moved after [cacheDays] days.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="AnimeBossSummon.QuestNode_ShardQuest">
+      <defend>false</defend>
+    </root>
+  </QuestScriptDef>
+
+  <QuestScriptDef>
+    <defName>ABS_DefendQuest</defName>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <randomlySelectable>false</randomlySelectable>
+    <expireDaysRange>3~5</expireDaysRange>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->The [runaway] [courier]</li>
+        <li>questName->[runaway] [courier]</li>
+        <li>runaway->Runaway</li>
+        <li>runaway->Hunted</li>
+        <li>runaway->Desperate</li>
+        <li>runaway->Last</li>
+        <li>courier->Courier</li>
+        <li>courier->Delivery</li>
+        <li>courier->Parcel</li>
+        <li>courier->Witness</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->Someone has run from [villains] with a bag of summon shards, and wants to leave it with people who can protect it. [villains] will follow the trail to your colony.\n\nIf you accept, a gang will attack in about [arrival]. Beat them, and the [shardCount] shards are yours.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="AnimeBossSummon.QuestNode_ShardQuest">
+      <defend>true</defend>
+    </root>
+  </QuestScriptDef>
+
+  <!-- The free first summon. Fired by the summon manager a few days in, never by a storyteller. -->
+  <IncidentDef>
+    <defName>ABS_HeroPod</defName>
+    <label>signal from another world</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>AnimeBossSummon.IncidentWorker_HeroPod</workerClass>
+    <baseChance>0</baseChance>
+    <letterLabel>Signal from another world</letterLabel>
+    <letterText>A drop pod has come down near your colony, although nothing in orbit admits to launching it.\n\nInside is a packed summon beacon, still warm, and ten glowing shards. Somebody wanted you to have this.\n\nInstall the beacon and open the summon hall. These shards are enough for one call, and someone is already waiting to answer. After that, every shard has to be earned.</letterText>
+    <letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
   <!-- Only made by the villain arcs, never by a storyteller -->
   <QuestScriptDef>
     <defName>ABS_Showdown</defName>
@@ -226,9 +550,19 @@
   <MainButtonDef>
     <defName>ABS_Heroes</defName>
     <label>heroes</label>
-    <description>Summon heroes, recall or deploy them, and track villain arcs.</description>
+    <description>Recall or deploy your heroes, and track villain arcs.</description>
     <tabWindowClass>AnimeBossSummon.MainTabWindow_Heroes</tabWindowClass>
     <order>67</order>
+  </MainButtonDef>
+
+  <MainButtonDef>
+    <defName>ABS_SummonHall</defName>
+    <label>summon hall</label>
+    <description>See every hero, choose who to hope for, and spend summon shards.</description>
+    <tabWindowClass>AnimeBossSummon.MainTabWindow_Summon</tabWindowClass>
+    <order>68</order>
+    <minimized>true</minimized>
+    <iconPath>UI/Buttons/ABS_SummonHall</iconPath>
   </MainButtonDef>
 
 </Defs>

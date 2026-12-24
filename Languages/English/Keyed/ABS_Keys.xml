@@ -5,9 +5,60 @@
   <ABS_SummonButton>Summon ({0} shards)</ABS_SummonButton>
   <ABS_ShardCount>{0} shards (a summon costs {1})</ABS_ShardCount>
   <ABS_FirstSummon>Your first summon always calls the pack's main hero.</ABS_FirstSummon>
-  <ABS_Featured>Featured: {0}. Guaranteed within {1} summons.</ABS_Featured>
   <ABS_Pity>A new hero is guaranteed within {0} summons.</ABS_Pity>
-  <ABS_AllOwned>Every hero has answered. Summons can now strengthen them.</ABS_AllOwned>
+  <ABS_AllOwned>Every hero has answered. Each summon now raises the Quirk of one of them.</ABS_AllOwned>
+  <ABS_AllMaxed>Every hero here is already at their strongest.</ABS_AllMaxed>
+  <ABS_SummonHall>Summon hall</ABS_SummonHall>
+  <ABS_OpenHall>Summon hall</ABS_OpenHall>
+  <ABS_OpenHallDesc>See every hero, choose who to hope for, and spend summon shards.</ABS_OpenHallDesc>
+  <ABS_HallOdds>Next summon</ABS_HallOdds>
+  <ABS_HallNew>New hero: {0}. Otherwise a hero you have gains a Quirk level.</ABS_HallNew>
+  <ABS_HallFocus>Hoping for</ABS_HallFocus>
+  <ABS_FocusWanted>{0} is three times as likely, and certain within {1} summons.</ABS_FocusWanted>
+  <ABS_FocusOwned>{0} is already here, and will be the one to grow.</ABS_FocusOwned>
+  <ABS_FocusNone>Nobody yet. Pick a hero and hope for them. They become three times as likely, and certain within {0} summons.</ABS_FocusNone>
+  <ABS_SetFocus>Hope for {0}</ABS_SetFocus>
+  <ABS_Focused>Hoping for {0}</ABS_Focused>
+  <ABS_HallQuirk>Quirk: {0}</ABS_HallQuirk>
+  <ABS_HallLevel>Lv {0}</ABS_HallLevel>
+  <ABS_HallPower>Uses {0} {1}. Ready again after {2}.</ABS_HallPower>
+  <ABS_HallEarn>Earning shards</ABS_HallEarn>
+  <ABS_EarnQuest>Quests: {0}</ABS_EarnQuest>
+  <ABS_EarnQuestOpen>"{0}" is open now. See the quests tab.</ABS_EarnQuestOpen>
+  <ABS_EarnQuestNext>the next lead should turn up in about {0}.</ABS_EarnQuestNext>
+  <ABS_EarnQuestLater>leads start to turn up once your first hero is here.</ABS_EarnQuestLater>
+  <ABS_EarnRaid>Villain raids: beating a named villain pays shards on this difficulty.</ABS_EarnRaid>
+  <ABS_EarnRaidNo>Villain raids: these only pay shards from {0} upward.</ABS_EarnRaidNo>
+  <ABS_EarnShowdown>Showdowns: defeating a villain in their hideout always pays, and pays the most.</ABS_EarnShowdown>
+  <ABS_RevealCalling>Someone hears the call...</ABS_RevealCalling>
+  <ABS_RevealWho>Who is it?</ABS_RevealWho>
+  <ABS_RevealIsNew>NEW HERO</ABS_RevealIsNew>
+  <ABS_RevealIsGrow>QUIRK UP</ABS_RevealIsGrow>
+  <ABS_RevealNew>{0} has answered!</ABS_RevealNew>
+  <ABS_RevealGrow>{0} went beyond! Quirk level {1}.</ABS_RevealGrow>
+  <ABS_GangArrives>Gang arrives in {0}</ABS_GangArrives>
+  <ABS_GangLabel>{0}: gang attack</ABS_GangLabel>
+  <ABS_GangText>{0} followed the trail. They are here for the shards, and they will not leave without them.\n\nBeat them and the shards are yours.</ABS_GangText>
+  <ABS_SettingRaidShards>Villain raids pay summon shards from this difficulty upward. Quests and showdowns always pay.</ABS_SettingRaidShards>
+  <ABS_SettingGangSize>Size of villain gangs: {0}</ABS_SettingGangSize>
+  <ABS_SettingRecovery>Recovery after a fatal blow: about {0} days</ABS_SettingRecovery>
+  <ABS_SettingTransform>Show transformations</ABS_SettingTransform>
+  <ABS_SettingTransformDesc>Suiting up takes two seconds, with a show that fits the Quirk. If this is off, heroes change at once.</ABS_SettingTransformDesc>
+  <ABS_Adopted>{0} has been recognized and added to the hero roster.</ABS_Adopted>
+  <ABS_SettingDev>Dev mode for this mod</ABS_SettingDev>
+  <ABS_SettingDevDesc>For testing. Adds shortcuts to the summon hall and the switches below. More actions are in the game's own debug menu, under Anime Boss Summon.</ABS_SettingDevDesc>
+  <ABS_SettingFree>Summons cost nothing</ABS_SettingFree>
+  <ABS_SettingNoCooldowns>Hero powers have no cooldown</ABS_SettingNoCooldowns>
+  <ABS_SettingStamina>Hero powers use no stamina</ABS_SettingStamina>
+  <ABS_SettingInstant>Heroes recover at once</ABS_SettingInstant>
+  <ABS_AutoQuirk>Auto Quirk</ABS_AutoQuirk>
+  <ABS_AutoQuirkDesc>While drafted and fighting, use powers without being told to. The biggest power is saved for a crowd or a dangerous enemy.\n\nRight-click a single power to switch only that one. Leaps start switched off, so that nobody jumps out of the line by surprise.</ABS_AutoQuirkDesc>
+  <ABS_AutoOn>Used automatically in a fight. Right-click to stop that.</ABS_AutoOn>
+  <ABS_AutoOff>Only used when ordered. Right-click to use it automatically.</ABS_AutoOff>
+  <ABS_NeedCostume>Only in the hero outfit. Suit up first.</ABS_NeedCostume>
+  <ABS_HallUltimate>Needs the hero outfit.</ABS_HallUltimate>
+  <ABS_PhaseLabel>{0} gets back up</ABS_PhaseLabel>
+  <ABS_PhaseText>{0} was beaten, and stood up again. They are stronger, their wounds are gone, and more of their people are coming.\n\nPhase {1} of {2}.</ABS_PhaseText>
   <ABS_Recall>Recall</ABS_Recall>
   <ABS_Deploy>Deploy</ABS_Deploy>
   <ABS_Locate>Locate</ABS_Locate>
@@ -19,7 +70,7 @@
   <ABS_StatusRecovering>Recovering, ready in {0}</ABS_StatusRecovering>
   <ABS_NoMap>Open a colony map first.</ABS_NoMap>
   <ABS_NeedPack>Install a hero pack first.</ABS_NeedPack>
-  <ABS_NeedBeacon>You need a powered summon beacon on this map.</ABS_NeedBeacon>
+  <ABS_NeedBeacon>You need a summon beacon on this map.</ABS_NeedBeacon>
   <ABS_NeedShards>You need {0} summon shards that are not forbidden.</ABS_NeedShards>
   <ABS_NotOnMap>This hero is not on a map.</ABS_NotOnMap>
   <ABS_Downed>Downed heroes cannot be recalled. Rescue them first.</ABS_Downed>
@@ -29,13 +80,9 @@
   <ABS_SummonedText>{0} answered your call and joined the colony.\n\n{1}</ABS_SummonedText>
   <ABS_AscendLabel>{0} went beyond</ABS_AscendLabel>
   <ABS_AscendText>The shards resonated with {0}, raising their Quirk to level {1}.</ABS_AscendText>
-  <ABS_Supplies>No hero answered this time, but supplies came through: {0}. Guaranteed hero within {1} summons.</ABS_Supplies>
   <ABS_HeroLost>{0} vanished, and can be summoned again.</ABS_HeroLost>
   <ABS_RetreatLabel>{0} retreated</ABS_RetreatLabel>
   <ABS_RetreatText>{0} was pulled out moments before a fatal blow. They will be ready to deploy again in {1}, with their gear and training intact.</ABS_RetreatText>
-  <ABS_OpenRoster>Hero roster</ABS_OpenRoster>
-  <ABS_OpenRosterDesc>Summon, recall and deploy heroes.</ABS_OpenRosterDesc>
-  <ABS_CondenserProgress>Condensing shard: {0}</ABS_CondenserProgress>
   <ABS_VillainArcs>Villain arcs</ABS_VillainArcs>
   <ABS_ArcTitle>Tier {0}: {1}</ABS_ArcTitle>
   <ABS_ArcCompleted>Defeated for good.</ABS_ArcCompleted>
@@ -60,12 +107,13 @@
   <ABS_NoQuirk>Needs the matching Quirk.</ABS_NoQuirk>
   <ABS_NeedStamina>Needs {0} {1}.</ABS_NeedStamina>
   <ABS_SuitUp>Suit up</ABS_SuitUp>
-  <ABS_SuitUpDesc>Change into costume and fight as {0}.\n\nThe costume is armored and mends itself each time it is put on. In costume, Quirk powers are {1} stronger and stamina returns {2} faster, but everyday work is slower.</ABS_SuitUpDesc>
+  <ABS_SuitUpDesc>Change into costume and fight as {0}.\n\nThe costume is heavily armored and mends itself each time it is put on. In costume, Quirk powers are {1} stronger, stamina returns {2} faster, and the biggest power is unlocked. Everyday work is slower.</ABS_SuitUpDesc>
   <ABS_StandDown>Stand down</ABS_StandDown>
   <ABS_StandDownDesc>Change back into everyday clothes and go by {0} again.</ABS_StandDownDesc>
   <ABS_DownedCostume>Cannot change clothes while downed.</ABS_DownedCostume>
   <ABS_VillainEscaped>{0} was beaten and slipped away. They will be back.</ABS_VillainEscaped>
-  <ABS_RaidBeatenText>{0} was beaten, and got away before anyone could finish it. Everyone they brought is running.\n\nThey left {1} summon shards behind.</ABS_RaidBeatenText>
+  <ABS_RaidBeatenText>{0} was beaten, and got away before anyone could finish it. Everyone they brought is running.</ABS_RaidBeatenText>
+  <ABS_RaidBeatenShards>They left {0} summon shards behind.</ABS_RaidBeatenShards>
   <ABS_RaidBeatenRival>{0} will remember that it was {1} who did this.</ABS_RaidBeatenRival>
   <ABS_RaidBeatenReturn>{0} will come back stronger. Nobody dies for good in a raid, so keep beating them until their trail can be followed home.</ABS_RaidBeatenReturn>
   <ABS_RaidBeatenTrail>This time {0} left a trail. Your people are following it to the hideout, and there they can be finished.</ABS_RaidBeatenTrail>
@@ -73,10 +121,33 @@
   <ABS_ReturnRivalText>{0} is back, and looking for {2}. It is their return number {1}, and they are stronger than before.</ABS_ReturnRivalText>
   <ABS_HideoutLabel>{0}'s hideout</ABS_HideoutLabel>
   <ABS_ShowdownName>Showdown with {0}</ABS_ShowdownName>
-  <ABS_ShowdownText>The trail ends here. {0} has got away from you this many times: {3}. Now you know where they go afterwards, and there is no way out of it.\n\nTake a caravan to the hideout and finish the fight. Heroes can also be deployed straight onto the map once somebody has arrived. This is the only place where {0} can be killed.\n\nReward: {1} summon shards. The hideout will be abandoned in {2}, and after that {0} goes back to raiding.</ABS_ShowdownText>
+  <ABS_ShowdownText>The trail ends here. {0} has got away from you this many times: {3}. Now you know where they go afterwards, and there is no way out of it.\n\nTake a caravan to the hideout and finish the fight. Heroes can also be deployed straight onto the map once somebody has arrived. This is the only place where {0} can be killed, and they will not make it easy: they have to be beaten {4} times, and come back stronger each time.\n\nReward: {1} summon shards. The hideout will be abandoned in {2}, and after that {0} goes back to raiding.</ABS_ShowdownText>
   <ABS_ShowdownMissedLabel>{0} moved on</ABS_ShowdownMissedLabel>
   <ABS_ShowdownMissedText>{0} abandoned the hideout before it was finished. Expect another raid in about {1}. Beat it, and the trail can be picked up again.</ABS_ShowdownMissedText>
   <ABS_ArcShowdown>{0}'s hideout has been found! Finish it within {1}.</ABS_ArcShowdown>
   <ABS_ArcReturning>{0} got away. Escapes so far: {1}. Back in about {2}.</ABS_ArcReturning>
   <ABS_ArcTracking>{0} got away. Escapes so far: {1}. Hideout found in about {2}.</ABS_ArcTracking>
+  <ABS_NeedKey>Needs a {0} on this map, not forbidden. Beating the one who holds it is the only way to get it.</ABS_NeedKey>
+  <ABS_SecretTagline>Nobody knows who this is.</ABS_SecretTagline>
+  <ABS_SecretTitle>mystery summon</ABS_SecretTitle>
+  <ABS_SecretFound>You have the {0}. It is time to find out who it belongs to.</ABS_SecretFound>
+  <ABS_SecretQuest>The trail is hot. See the quest: {0}</ABS_SecretQuest>
+  <ABS_SecretElsewhere>You have won the {0}, but it is not on this map. Bring it to a summon beacon.</ABS_SecretElsewhere>
+  <ABS_CallSecret>Use the {0}</ABS_CallSecret>
+  <ABS_RewindTip>{0} can turn a recovering hero back to before they were hurt, so that they are ready at once.</ABS_RewindTip>
+  <ABS_RewindConfirm>Have {1} turn {0} back? {0} will be ready to deploy at once, in full health. {1} will be in a coma for 3 days afterwards.</ABS_RewindConfirm>
+  <ABS_RewoundLabel>{0} turned back</ABS_RewoundLabel>
+  <ABS_RewoundText>{1} has turned {0} back to before anything was wrong. Every wound, scar, illness and addiction is gone, and so are the years: {0} is {2} now, and all of their powers are ready.\n\n{1} has collapsed, and will sleep for 3 days. Put them in a bed and let them rest.</ABS_RewoundText>
+  <ABS_Rebuilt>{0} has put their whole body back together. They have to be hurt faster than that, or have their Quirk erased.</ABS_Rebuilt>
+  <ABS_EveryoneDown>Nobody from the colony is left standing. Send someone in within {1}, or {0} wins.</ABS_EveryoneDown>
+  <ABS_RescueFailedLabel>Failed: {0}</ABS_RescueFailedLabel>
+  <ABS_RescueLost>Everyone who went in is down, and {0} has won. By the time anyone else gets there, the compound will be empty.</ABS_RescueLost>
+  <ABS_RescueLeft>Your people have left, and {0} is still alive. The compound has been cleared out overnight.</ABS_RescueLeft>
+  <ABS_RescueLate>Nobody came in time. {0} has moved on, and taken everyone along.</ABS_RescueLate>
+  <ABS_RescueAgain>Your scouts are not giving up. They expect to find the new place in about {0}.</ABS_RescueAgain>
+  <ABS_RescueReopenLabel>{0} is alive</ABS_RescueReopenLabel>
+  <ABS_RescueReopenText>The body was a fake. {0} is good at putting those together, and has gone on with the work as if nothing had happened.\n\nThere is somebody else in that hideout, too: somebody small, who does not want to be there. Your scouts expect to have the location in about {1}.</ABS_RescueReopenText>
+  <ABS_PrizeBackLabel>{0} found</ABS_PrizeBackLabel>
+  <ABS_PrizeBackText>The {0} was lost, but it seems to know where it belongs. It has turned up near your colony.</ABS_PrizeBackText>
+  <ABS_SettingSuspense>Summon suspense: {0} seconds for three stars, {1} for five (a click always skips it)</ABS_SettingSuspense>
 </LanguageData>

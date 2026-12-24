@@ -3,6 +3,17 @@
 The base for the Anime Boss Summon packs for RimWorld 1.7. It holds summoning, the
 hero roster, Quirks, costumes, retreats, and villains who escape and return.
 
+- The first summon is free. It falls out of the sky a few days into the game.
+- After that, summon shards have to be earned. Quests and showdowns always pay.
+  Villain raids pay on Blood and Dust and harder, which you can change in the
+  mod settings. Shards cannot be bought or sold.
+- The summon hall, the star button at the bottom of the screen, shows every hero
+  and the odds, and lets you pick who to hope for.
+- Heroes fight at full strength only in their hero outfit. Drafted heroes use
+  their powers by themselves, which you can switch off per hero or per power.
+- The mod settings hold raid size, recovery time and a developer mode for
+  testing.
+
 It adds no heroes of its own, so install at least one pack:
 
 - [My Hero Academia](https://github.com/LicensedLeaf/Rimworld-Anime-Mod)
