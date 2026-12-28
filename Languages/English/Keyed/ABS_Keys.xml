@@ -46,7 +46,7 @@
   <ABS_SettingTransformDesc>Suiting up takes two seconds, with a show that fits the Quirk. If this is off, heroes change at once.</ABS_SettingTransformDesc>
   <ABS_Adopted>{0} has been recognized and added to the hero roster.</ABS_Adopted>
   <ABS_SettingDev>Dev mode for this mod</ABS_SettingDev>
-  <ABS_SettingDevDesc>For testing. Adds shortcuts to the summon hall and the switches below. More actions are in the game's own debug menu, under Anime Boss Summon.</ABS_SettingDevDesc>
+  <ABS_SettingDevDesc>For testing. Adds shortcuts to the summon hall, the switches below, and buttons on a selected hero that change the Quirk level. More actions are in the game's own debug menu, under Anime Boss Summon.</ABS_SettingDevDesc>
   <ABS_SettingFree>Summons cost nothing</ABS_SettingFree>
   <ABS_SettingNoCooldowns>Hero powers have no cooldown</ABS_SettingNoCooldowns>
   <ABS_SettingStamina>Hero powers use no stamina</ABS_SettingStamina>
@@ -97,9 +97,28 @@
   <ABS_ArcWarningLabel>Villains stirring: {0}</ABS_ArcWarningLabel>
   <ABS_ArcVictoryLabel>Victory: {0}</ABS_ArcVictoryLabel>
   <ABS_QuirkTitle>{0} Lv {1}</ABS_QuirkTitle>
-  <ABS_QuirkTooltip>{0}, level {1}. Powers use {2}, which returns at {3} per second, twice as fast while resting.\n\nPower strength: {4}. The Quirk grows as it is used, and fastest in real fights.</ABS_QuirkTooltip>
-  <ABS_QuirkXp>Growth: {0} / {1}</ABS_QuirkXp>
-  <ABS_QuirkNext>Level {0} unlocks: {1}</ABS_QuirkNext>
+  <ABS_QuirkTipLevel>{0}, level {1} of {2}</ABS_QuirkTipLevel>
+  <ABS_QuirkXp>Growth to the next level: {0} / {1} ({2})</ABS_QuirkXp>
+  <ABS_QuirkTipGrown>Fully grown.</ABS_QuirkTipGrown>
+  <ABS_QuirkTipPower>Power strength: {0} ({1} from the level)</ABS_QuirkTipPower>
+  <ABS_QuirkTipCostume>The hero outfit multiplies it by {0}.</ABS_QuirkTipCostume>
+  <ABS_QuirkTipStamina>{0}: {1}, returns at {2} per second, twice as fast while resting</ABS_QuirkTipStamina>
+  <ABS_QuirkTipPowers>Powers</ABS_QuirkTipPowers>
+  <ABS_QuirkTipLine>Level {0}: {1}</ABS_QuirkTipLine>
+  <ABS_QuirkTipLocked>(not learned yet)</ABS_QuirkTipLocked>
+  <ABS_QuirkTipNext>Level {0} brings</ABS_QuirkTipNext>
+  <ABS_QuirkTipGain>+{0} power strength, +{1} {2}</ABS_QuirkTipGain>
+  <ABS_QuirkTipNew>New power: {0}</ABS_QuirkTipNew>
+  <ABS_QuirkTipHow>Using powers makes it grow. Practice without enemies around counts for {0}. A summon that calls a hero you already have can raise it too.</ABS_QuirkTipHow>
+  <ABS_QuirkLocked>Learned at Quirk level {0}. The Quirk is level {1} now.</ABS_QuirkLocked>
+  <ABS_PowerGrowth>Strength at Quirk level {0}: {1}. Next level: {2}.</ABS_PowerGrowth>
+  <ABS_PowerGrown>Strength at Quirk level {0}: {1}, the highest.</ABS_PowerGrown>
+  <ABS_PowerFlat>The effect stays the same at every Quirk level.</ABS_PowerFlat>
+  <ABS_DevLevelUp>DEV: Quirk level +1</ABS_DevLevelUp>
+  <ABS_DevLevelDown>DEV: Quirk level -1</ABS_DevLevelDown>
+  <ABS_DevLevelMax>DEV: Quirk level max</ABS_DevLevelMax>
+  <ABS_DevLevelDesc>For testing. The Quirk is level {0} of {1}. Powers are learned and forgotten to match.</ABS_DevLevelDesc>
+  <ABS_DevLevelEnd>The Quirk is already level {0}.</ABS_DevLevelEnd>
   <ABS_QuirkCost>Uses {0} {1}</ABS_QuirkCost>
   <ABS_QuirkLevel>{0}'s {1} grew to level {2}.</ABS_QuirkLevel>
   <ABS_QuirkLevelPower>{0}'s {1} grew to level {2} and unlocked {3}!</ABS_QuirkLevelPower>
