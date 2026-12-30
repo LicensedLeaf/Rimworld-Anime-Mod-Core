@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Pictures with the frames of an animation. Any pack can use them in an AnimeBossSummon.PowerEffectDef. -->
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Boom</defName>
+    <path>Things/Effects/ABS_boom</path>
+    <cols>4</cols>
+    <rows>4</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Dust</defName>
+    <path>Things/Effects/ABS_dust</path>
+    <cols>4</cols>
+    <rows>4</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Mist</defName>
+    <path>Things/Effects/ABS_mist</path>
+    <cols>4</cols>
+    <rows>4</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_FireBlue</defName>
+    <path>Things/Effects/ABS_fire_blue</path>
+    <cols>4</cols>
+    <rows>4</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Wave</defName>
+    <path>Things/Effects/ABS_wave</path>
+    <cols>4</cols>
+    <rows>4</rows>
+    <frames>12</frames>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Ice</defName>
+    <path>Things/Effects/ABS_ice</path>
+    <cols>4</cols>
+    <rows>2</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Bolt</defName>
+    <path>Things/Effects/ABS_bolt_green</path>
+    <cols>2</cols>
+    <rows>4</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Crack</defName>
+    <path>Things/Effects/ABS_crack</path>
+    <cols>2</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Frost</defName>
+    <path>Things/Effects/ABS_frost</path>
+    <cols>2</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Feather</defName>
+    <path>Things/Effects/ABS_feather</path>
+    <cols>1</cols>
+    <rows>4</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Rock</defName>
+    <path>Things/Effects/ABS_rock</path>
+    <cols>4</cols>
+    <rows>2</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Whip</defName>
+    <path>Things/Effects/ABS_whip</path>
+    <cols>1</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Glow</defName>
+    <path>Things/Effects/ABS_glow</path>
+    <cols>1</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Streak</defName>
+    <path>Things/Effects/ABS_streak</path>
+    <cols>1</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Ring</defName>
+    <path>Things/Effects/ABS_ring</path>
+    <cols>1</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Spark</defName>
+    <path>Things/Effects/ABS_spark</path>
+    <cols>1</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+</Defs>
