@@ -110,6 +110,7 @@
   <ABS_QuirkTipGain>+{0} power strength, +{1} {2}</ABS_QuirkTipGain>
   <ABS_QuirkTipNew>New power: {0}</ABS_QuirkTipNew>
   <ABS_QuirkTipHow>Using powers makes it grow. Practice without enemies around counts for {0}. A summon that calls a hero you already have can raise it too.</ABS_QuirkTipHow>
+  <ABS_DoubleOfDouble>A copy cannot make copies.</ABS_DoubleOfDouble>
   <ABS_QuirkLocked>Learned at Quirk level {0}. The Quirk is level {1} now.</ABS_QuirkLocked>
   <ABS_PowerGrowth>Strength at Quirk level {0}: {1}. Next level: {2}.</ABS_PowerGrowth>
   <ABS_PowerGrown>Strength at Quirk level {0}: {1}, the highest.</ABS_PowerGrown>

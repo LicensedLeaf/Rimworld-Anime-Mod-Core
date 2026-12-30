@@ -241,6 +241,25 @@
   </HediffDef>
 
   <HediffDef>
+    <defName>ABS_Double</defName>
+    <label>copy</label>
+    <description>Not the real one. A copy hits half as hard, breaks easily, and falls apart after a while.</description>
+    <hediffClass>AnimeBossSummon.Hediff_Double</hediffClass>
+    <defaultLabelColor>(0.7, 0.7, 0.75)</defaultLabelColor>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <stages>
+      <li>
+        <painFactor>0</painFactor>
+        <statFactors>
+          <IncomingDamageFactor>2.5</IncomingDamageFactor>
+          <MeleeDamageFactor>0.5</MeleeDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
     <defName>ABS_Unleashed</defName>
     <label>unleashed</label>
     <description>Cornered, with nothing left to protect. Each time they are beaten they stand up again, worse than before.</description>
