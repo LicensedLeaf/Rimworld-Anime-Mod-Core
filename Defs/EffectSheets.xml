@@ -116,4 +116,67 @@
     <rows>1</rows>
   </AnimeBossSummon.EffectSheetDef>
 
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Fire</defName>
+    <path>Things/Effects/ABS_fire</path>
+    <cols>4</cols>
+    <rows>4</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Flame</defName>
+    <path>Things/Effects/ABS_flame</path>
+    <cols>4</cols>
+    <rows>4</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Puff</defName>
+    <path>Things/Effects/ABS_puff</path>
+    <cols>4</cols>
+    <rows>4</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Spike</defName>
+    <path>Things/Effects/ABS_spike</path>
+    <cols>4</cols>
+    <rows>2</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_BoltWhite</defName>
+    <path>Things/Effects/ABS_bolt_white</path>
+    <cols>2</cols>
+    <rows>4</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Slash</defName>
+    <path>Things/Effects/ABS_slash</path>
+    <cols>4</cols>
+    <rows>2</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Burst</defName>
+    <path>Things/Effects/ABS_burst</path>
+    <cols>2</cols>
+    <rows>2</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Sound</defName>
+    <path>Things/Effects/ABS_sound</path>
+    <cols>1</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>ABS_FX_Sign</defName>
+    <path>Things/Effects/ABS_sign</path>
+    <cols>4</cols>
+    <rows>2</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
 </Defs>

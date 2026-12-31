@@ -11,8 +11,12 @@ hero roster, Quirks, costumes, retreats, and villains who escape and return.
   and the odds, and lets you pick who to hope for.
 - Heroes fight at full strength only in their hero outfit. Drafted heroes use
   their powers by themselves, which you can switch off per hero or per power.
-- The mod settings hold raid size, recovery time and a developer mode for
-  testing.
+- Quirks grow with use, most of all in real fights. Every level makes the powers,
+  the hero outfit and the hero's special gift stronger.
+- Hero powers also hurt your own people and buildings in the way, at half
+  strength. The aim turns red and counts who would be hit.
+- The mod settings hold raid size, how often villains come, the damage to your
+  own side, recovery time and a developer mode for testing.
 
 It adds no heroes of its own, so install at least one pack:
 

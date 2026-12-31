@@ -106,18 +106,157 @@
     <defaultLabelColor>(1, 0.82, 0.35)</defaultLabelColor>
     <isBad>false</isBad>
     <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>10</maxSeverity>
     <stages>
       <li>
-        <painFactor>0.6</painFactor>
+        <minSeverity>0</minSeverity>
+        <label>level 1</label>
+        <painFactor>0.60</painFactor>
         <statOffsets>
-          <ArmorRating_Sharp>0.60</ArmorRating_Sharp>
-          <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
-          <ArmorRating_Heat>0.50</ArmorRating_Heat>
+          <ArmorRating_Sharp>1.00</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.90</ArmorRating_Heat>
         </statOffsets>
         <statFactors>
-          <IncomingDamageFactor>0.75</IncomingDamageFactor>
+          <IncomingDamageFactor>0.60</IncomingDamageFactor>
           <MeleeDamageFactor>1.35</MeleeDamageFactor>
-          <MoveSpeed>1.1</MoveSpeed>
+          <MoveSpeed>1.10</MoveSpeed>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>2</minSeverity>
+        <label>level 2</label>
+        <painFactor>0.57</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>1.05</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.75</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.95</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.58</IncomingDamageFactor>
+          <MeleeDamageFactor>1.40</MeleeDamageFactor>
+          <MoveSpeed>1.11</MoveSpeed>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>3</minSeverity>
+        <label>level 3</label>
+        <painFactor>0.54</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>1.10</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.80</ArmorRating_Blunt>
+          <ArmorRating_Heat>1.00</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.56</IncomingDamageFactor>
+          <MeleeDamageFactor>1.45</MeleeDamageFactor>
+          <MoveSpeed>1.12</MoveSpeed>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>4</minSeverity>
+        <label>level 4</label>
+        <painFactor>0.51</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>1.15</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.85</ArmorRating_Blunt>
+          <ArmorRating_Heat>1.05</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.54</IncomingDamageFactor>
+          <MeleeDamageFactor>1.50</MeleeDamageFactor>
+          <MoveSpeed>1.13</MoveSpeed>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>5</minSeverity>
+        <label>level 5</label>
+        <painFactor>0.48</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>1.20</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.90</ArmorRating_Blunt>
+          <ArmorRating_Heat>1.10</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.52</IncomingDamageFactor>
+          <MeleeDamageFactor>1.55</MeleeDamageFactor>
+          <MoveSpeed>1.14</MoveSpeed>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>6</minSeverity>
+        <label>level 6</label>
+        <painFactor>0.45</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>1.25</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.95</ArmorRating_Blunt>
+          <ArmorRating_Heat>1.15</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.50</IncomingDamageFactor>
+          <MeleeDamageFactor>1.60</MeleeDamageFactor>
+          <MoveSpeed>1.15</MoveSpeed>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>7</minSeverity>
+        <label>level 7</label>
+        <painFactor>0.42</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>1.30</ArmorRating_Sharp>
+          <ArmorRating_Blunt>1.00</ArmorRating_Blunt>
+          <ArmorRating_Heat>1.20</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.48</IncomingDamageFactor>
+          <MeleeDamageFactor>1.65</MeleeDamageFactor>
+          <MoveSpeed>1.16</MoveSpeed>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>8</minSeverity>
+        <label>level 8</label>
+        <painFactor>0.39</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>1.35</ArmorRating_Sharp>
+          <ArmorRating_Blunt>1.05</ArmorRating_Blunt>
+          <ArmorRating_Heat>1.25</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.46</IncomingDamageFactor>
+          <MeleeDamageFactor>1.70</MeleeDamageFactor>
+          <MoveSpeed>1.17</MoveSpeed>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>9</minSeverity>
+        <label>level 9</label>
+        <painFactor>0.36</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>1.40</ArmorRating_Sharp>
+          <ArmorRating_Blunt>1.10</ArmorRating_Blunt>
+          <ArmorRating_Heat>1.30</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.44</IncomingDamageFactor>
+          <MeleeDamageFactor>1.75</MeleeDamageFactor>
+          <MoveSpeed>1.18</MoveSpeed>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>10</minSeverity>
+        <label>level 10</label>
+        <painFactor>0.33</painFactor>
+        <statOffsets>
+          <ArmorRating_Sharp>1.45</ArmorRating_Sharp>
+          <ArmorRating_Blunt>1.15</ArmorRating_Blunt>
+          <ArmorRating_Heat>1.35</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.42</IncomingDamageFactor>
+          <MeleeDamageFactor>1.80</MeleeDamageFactor>
+          <MoveSpeed>1.19</MoveSpeed>
         </statFactors>
       </li>
     </stages>
@@ -583,5 +722,17 @@
     <minimized>true</minimized>
     <iconPath>UI/Buttons/ABS_SummonHall</iconPath>
   </MainButtonDef>
+
+  <!-- Villain raids that can come at any time. A color of its own, so that nobody takes one for an ordinary raid. -->
+  <LetterDef>
+    <defName>ABS_VillainThreat</defName>
+    <color>(150, 40, 190)</color>
+    <flashColor>(210, 60, 255)</flashColor>
+    <flashInterval>60</flashInterval>
+    <bounce>true</bounce>
+    <arriveSound>LetterArrive_BadUrgentBig</arriveSound>
+    <pauseMode>MajorThreat</pauseMode>
+    <forcedSlowdown>true</forcedSlowdown>
+  </LetterDef>
 
 </Defs>

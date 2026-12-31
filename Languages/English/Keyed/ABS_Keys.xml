@@ -177,4 +177,25 @@
   <ABS_OwnLook_Copy>Copy the numbers</ABS_OwnLook_Copy>
   <ABS_OwnLook_Copied>Copied. Paste them over the same lines in the file of {0}.</ABS_OwnLook_Copied>
   <ABS_OwnLook_None>{0} wears no drawings of your own right now.</ABS_OwnLook_None>
+
+  <!-- Raids that can come at any time -->
+  <ABS_RaidsAnytime>Raids that can come at any time</ABS_RaidsAnytime>
+  <ABS_RaidOpen>{0}: they know where you are</ABS_RaidOpen>
+  <ABS_RaidShut>{0}: needs {1}</ABS_RaidShut>
+  <ABS_ReqLevels>{0} Quirk levels in total (now {1})</ABS_ReqLevels>
+  <ABS_ReqArc>a victory over {0}</ABS_ReqArc>
+  <ABS_ReqDay>day {0}</ABS_ReqDay>
+  <ABS_RaidLedBy>Leading them: {0}.</ABS_RaidLedBy>
+  <ABS_StabbedLabel>Stabbed: {0}</ABS_StabbedLabel>
+  <ABS_StabbedText>{0} was stabbed, and nobody saw who did it. There was no fight and no raid. It was somebody who was allowed to stand that close.\n\nAttack or arrest the right guest to end this. If you are right, nobody will hold it against you. If you are wrong, they will.</ABS_StabbedText>
+  <ABS_ClueGender>{0} have guests here. The wounds say that whoever did it is {1}.</ABS_ClueGender>
+  <ABS_ClueClothes>A witness saw someone hurry away. All they remember is this piece of clothing: {0}.</ABS_ClueClothes>
+  <ABS_ClueAge>The height of the wounds and the footprints suggest somebody in their {0}s.</ABS_ClueAge>
+  <ABS_ClueName>This time somebody got a good look. The guest who calls themselves {0} is not who they say they are.</ABS_ClueName>
+  <ABS_SettingRaidPace>Nomu, League and villain raids: {0}</ABS_SettingRaidPace>
+  <ABS_SettingFriendlyFire>Hero powers hurt your own people and buildings: {0}</ABS_SettingFriendlyFire>
+  <ABS_SettingOff>off</ABS_SettingOff>
+  <ABS_HitsOwn>Hits {0} of your own</ABS_HitsOwn>
+  <ABS_PerkLevel>level {0}</ABS_PerkLevel>
+  <ABS_QuirkTipBody>The hero form gets tougher and hits harder, and the hero's special gift grows by {0}</ABS_QuirkTipBody>
 </LanguageData>
