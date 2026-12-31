@@ -195,6 +195,43 @@
   <ABS_SettingRaidPace>Nomu, League and villain raids: {0}</ABS_SettingRaidPace>
   <ABS_SettingFriendlyFire>Hero powers hurt your own people and buildings: {0}</ABS_SettingFriendlyFire>
   <ABS_SettingOff>off</ABS_SettingOff>
+  <!-- Protection money -->
+  <ABS_PayProtection>Pay {0} silver</ABS_PayProtection>
+  <ABS_RefuseProtection>Refuse</ABS_RefuseProtection>
+  <ABS_NotEnoughSilver>only {0} of {1} silver at home</ABS_NotEnoughSilver>
+  <ABS_ProtectionPaid>Paid. They will ask again in {0}.</ABS_ProtectionPaid>
+  <ABS_ProtectionAsked>They want {0} silver. Time to answer: {1}.</ABS_ProtectionAsked>
+  <ABS_ProtectionFeud>Refused. Raids so far: {0}. The next one is due in {1}, and each is stronger than the last. Paying ends it at once.</ABS_ProtectionFeud>
+
+  <!-- Taken, and replaced -->
+  <ABS_TakenLabel>Taken: {0}</ABS_TakenLabel>
+  <ABS_TakenText>{0} is gone. There was a snap of fingers and a glass marble, and it is in {1}'s pocket now.\n\nStop {1} before a gate is reached, or bring down whoever keeps the gates open, and {0} is free.</ABS_TakenText>
+  <ABS_GoneText>{1} got away with {0}.\n\nThe villains will not keep a prisoner they have to defend. Beat the next villain raid, whichever it is, and {0} comes home.</ABS_GoneText>
+  <ABS_BackLabel>Back: {0}</ABS_BackLabel>
+  <ABS_BackText>{0} is back. The last thing they remember is somebody bowing.</ABS_BackText>
+  <ABS_BackHurt>{0} has found the way home, tired and beaten up. The villains had no more use for a prisoner.</ABS_BackHurt>
+  <ABS_TwoOfThem>A marble rolls across the floor and bursts, and {0} stands there. For a moment there are two of them. Then the other one runs.\n\nWhoever that was, they had been here for the whole fight.</ABS_TwoOfThem>
+  <ABS_SabotageLabel>Sabotage</ABS_SabotageLabel>
+  <ABS_SabotageText>Nobody came in from outside. These people were on their own when it happened:\n{0}</ABS_SabotageText>
+  <ABS_SabotageHint>Whoever does this knows the colony from the inside. A face can be copied. Implants cannot, and neither can family ties. Attack or arrest the right one to end it. An erased Quirk would also drop the mask.</ABS_SabotageHint>
+  <ABS_SabotageBroken>The {0} has stopped working. Somebody pulled out the parts by hand.</ABS_SabotageBroken>
+  <ABS_SabotageSmashed>The {0} has been smashed with something heavy.</ABS_SabotageSmashed>
+  <ABS_SabotageFood>The {0} has a strange smell. Somebody put something into it, so it is better not to eat it.</ABS_SabotageFood>
+  <ABS_SabotageStolen>Something is missing from the stores: {0} x {1}.</ABS_SabotageStolen>
+  <ABS_SabotageFire>There is a fire, and it did not start by itself.</ABS_SabotageFire>
+  <ABS_ImposterLeftLabel>{0} was not {0}</ABS_ImposterLeftLabel>
+  <ABS_ImposterLeftText>The person you took for {0} is gone, and left a note with a heart on it: "It was so nice being them!"\n\nIt was somebody else all along.</ABS_ImposterLeftText>
+
+  <!-- The one who runs through everything -->
+  <ABS_ChargeWarning>{0} is about to charge! Get everyone out of the marked lane.</ABS_ChargeWarning>
+  <ABS_ChargeCrashed>{0} ran into solid rock and is dazed. Now!</ABS_ChargeCrashed>
+  <ABS_ChargeStopped>{0} caught {1} and held on. Now!</ABS_ChargeStopped>
+  <ABS_SleepDose>{0} sways and yawns. That was dose {1} of {2}.</ABS_SleepDose>
+
+  <!-- Giants -->
+  <ABS_NeedGiant>only as a giant</ABS_NeedGiant>
+  <ABS_NeedSky>not under a roof</ABS_NeedSky>
+
   <ABS_HitsOwn>Hits {0} of your own</ABS_HitsOwn>
   <ABS_PerkLevel>level {0}</ABS_PerkLevel>
   <ABS_QuirkTipBody>The hero form gets tougher and hits harder, and the hero's special gift grows by {0}</ABS_QuirkTipBody>

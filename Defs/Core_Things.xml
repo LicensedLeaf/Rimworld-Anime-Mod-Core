@@ -735,4 +735,35 @@
     <forcedSlowdown>true</forcedSlowdown>
   </LetterDef>
 
+  <!-- Somebody wants silver, and the letter is where it is paid. No comms console needed. -->
+  <LetterDef>
+    <defName>ABS_ProtectionDemand</defName>
+    <letterClass>AnimeBossSummon.ChoiceLetter_Protection</letterClass>
+    <color>(214, 160, 40)</color>
+    <flashColor>(240, 190, 60)</flashColor>
+    <flashInterval>90</flashInterval>
+    <arriveSound>LetterArrive_BadUrgent</arriveSound>
+  </LetterDef>
+  <LetterDef>
+    <defName>ABS_ProtectionRaid</defName>
+    <letterClass>AnimeBossSummon.ChoiceLetter_Protection</letterClass>
+    <color>(204, 60, 50)</color>
+    <flashColor>(255, 90, 70)</flashColor>
+    <flashInterval>60</flashInterval>
+    <bounce>true</bounce>
+    <arriveSound>LetterArrive_BadUrgentBig</arriveSound>
+    <pauseMode>MajorThreat</pauseMode>
+    <forcedSlowdown>true</forcedSlowdown>
+  </LetterDef>
+
+  <HediffDef>
+    <defName>ABS_AcidCapsule</defName>
+    <label>acid capsule</label>
+    <description>A capsule that dissolves the weapon and the armor of its bearer as soon as they go down, so that nobody else can have them.</description>
+    <hediffClass>AnimeBossSummon.Hediff_AcidCapsule</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <everCurableByItem>false</everCurableByItem>
+  </HediffDef>
+
 </Defs>
