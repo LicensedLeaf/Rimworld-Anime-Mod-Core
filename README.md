@@ -4,6 +4,8 @@ The base for the Anime Boss Summon packs for RimWorld 1.7. It holds summoning, t
 hero roster, Quirks, costumes, retreats, and villains who escape and return.
 
 - The first summon is free. It falls out of the sky a few days into the game.
+- Your colonists set the shards into the ten slots of the beacon. When all ten
+  are in, it shines and can summon.
 - After that, summon shards have to be earned. Quests and showdowns always pay.
   Villain raids pay on Blood and Dust and harder, which you can change in the
   mod settings. Shards cannot be bought or sold.

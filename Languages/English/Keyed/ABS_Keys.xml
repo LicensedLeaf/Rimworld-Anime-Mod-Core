@@ -71,7 +71,12 @@
   <ABS_NoMap>Open a colony map first.</ABS_NoMap>
   <ABS_NeedPack>Install a hero pack first.</ABS_NeedPack>
   <ABS_NeedBeacon>You need a summon beacon on this map.</ABS_NeedBeacon>
-  <ABS_NeedShards>You need {0} summon shards that are not forbidden.</ABS_NeedShards>
+  <ABS_NeedShards>The beacon holds {0} of {1} shards. Colonists who haul attach every shard that is not forbidden.</ABS_NeedShards>
+  <ABS_BeaconSlots>Shards attached: {0} / {1}</ABS_BeaconSlots>
+  <ABS_BeaconReady>Every slot is filled. Somebody is listening.</ABS_BeaconReady>
+  <ABS_BeaconLoose>Still to be attached: {0}</ABS_BeaconLoose>
+  <ABS_BeaconFull>Ten shards are in place and the summon beacon shines. It is ready to call someone.</ABS_BeaconFull>
+  <ABS_HallLoose>{0} more on the map</ABS_HallLoose>
   <ABS_NotOnMap>This hero is not on a map.</ABS_NotOnMap>
   <ABS_Downed>Downed heroes cannot be recalled. Rescue them first.</ABS_Downed>
   <ABS_MentalState>This hero is having a mental break.</ABS_MentalState>

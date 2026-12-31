@@ -4,7 +4,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>ABS_SummonShard</defName>
     <label>summon shard</label>
-    <description>A sliver of crystallised willpower. Offer ten of them to a summon beacon and someone will answer.\n\nNo trader deals in them. Villains hoard them, so they have to be taken: from a guarded cache, from a gang that comes for yours, or from a villain who has been beaten for good.</description>
+    <description>A sliver of crystallised willpower. Set ten of them into a summon beacon and someone will answer.\n\nNo trader deals in them. Villains hoard them, so they have to be taken: from a guarded cache, from a gang that comes for yours, or from a villain who has been beaten for good.</description>
     <graphicData>
       <texPath>Things/Item/ABS_SummonShard</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -31,15 +31,14 @@
   <ThingDef ParentName="BuildingBase">
     <defName>ABS_SummonBeacon</defName>
     <label>summon beacon</label>
-    <description>Calls heroes from other worlds in exchange for summon shards. It draws on the shards alone and needs no power. It can be packed up and moved.</description>
+    <description>Calls heroes from other worlds in exchange for summon shards. Ten slots around the great crystal each hold one shard, and colonists who haul fill them. Once the last slot is taken the beacon shines and can call someone, which uses up all ten.\n\nIt draws on the shards alone and needs no power. It can be packed up and moved, shards and all.</description>
     <graphicData>
       <texPath>Things/Building/ABS_SummonBeacon</texPath>
-      <graphicClass>Graphic_Single</graphicClass>
+      <graphicClass>AnimeBossSummon.Graphic_SummonBeacon</graphicClass>
       <drawSize>(2.6, 2.6)</drawSize>
-      <shadowData>
-        <volume>(1.6, 0.6, 1.4)</volume>
-      </shadowData>
+      <drawOffset>(0, 0, 0.42)</drawOffset>
     </graphicData>
+    <uiIconPath>Things/Building/ABS_SummonBeacon/Slots_10</uiIconPath>
     <altitudeLayer>Building</altitudeLayer>
     <passability>PassThroughOnly</passability>
     <pathCost>50</pathCost>
@@ -73,10 +72,26 @@
     <uiOrder>2110</uiOrder>
     <comps>
       <li Class="CompProperties_Glower">
-        <glowRadius>6</glowRadius>
+        <glowRadius>8</glowRadius>
         <glowColor>(110, 200, 255, 0)</glowColor>
       </li>
-      <li Class="AnimeBossSummon.CompProperties_SummonBeacon" />
+      <li Class="AnimeBossSummon.CompProperties_SummonBeacon">
+        <fuelLabel>Shards</fuelLabel>
+        <fuelGizmoLabel>Shards</fuelGizmoLabel>
+        <fuelFilter>
+          <thingDefs>
+            <li>ABS_SummonShard</li>
+          </thingDefs>
+        </fuelFilter>
+        <fuelCapacity>10</fuelCapacity>
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <autoRefuelPercent>1</autoRefuelPercent>
+        <!-- Counts as fueled, and therefore gives light, only with every slot taken. -->
+        <minimumFueledThreshold>10</minimumFueledThreshold>
+        <drawOutOfFuelOverlay>false</drawOutOfFuelOverlay>
+        <showFuelGizmo>true</showFuelGizmo>
+      </li>
     </comps>
   </ThingDef>
 
@@ -692,7 +707,7 @@
     <workerClass>AnimeBossSummon.IncidentWorker_HeroPod</workerClass>
     <baseChance>0</baseChance>
     <letterLabel>Signal from another world</letterLabel>
-    <letterText>A drop pod has come down near your colony, although nothing in orbit admits to launching it.\n\nInside is a packed summon beacon, still warm, and ten glowing shards. Somebody wanted you to have this.\n\nInstall the beacon and open the summon hall. These shards are enough for one call, and someone is already waiting to answer. After that, every shard has to be earned.</letterText>
+    <letterText>A drop pod has come down near your colony, although nothing in orbit admits to launching it.\n\nInside is a packed summon beacon, still warm, and ten glowing shards. Somebody wanted you to have this.\n\nInstall the beacon and have the shards set into its ten slots. When it shines, open the summon hall. These shards are enough for one call, and someone is already waiting to answer. After that, every shard has to be earned.</letterText>
     <letterDef>PositiveEvent</letterDef>
   </IncidentDef>
 
